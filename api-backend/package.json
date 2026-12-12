@@ -15,8 +15,8 @@
   },
   "devDependencies": {
     "@types/node": "^20.0.0",
-    "@vercel/node": "^5.5.16",
+    "@vercel/node": "^40.0.0",
     "typescript": "^5.0.0",
-    "vercel": "^37.0.0"
+    "vercel": "^69.1.0"
   }
 }
